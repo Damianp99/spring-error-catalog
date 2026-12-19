@@ -1,3 +1,6 @@
+> [!WARNING]
+> **Archived repository (read-only snapshot).** Active development, Spring Boot 3.5.16 releases, auto-configuration, CI, and the runnable demo now live in [Damianp99/spring-error-suite](https://github.com/Damianp99/spring-error-suite).
+
 # spring-error-catalog
 
 Centralized catalog of application errors for Spring Boot projects, part of [Spring Error Suite](https://github.com/Damianp99/spring-error-suite).
